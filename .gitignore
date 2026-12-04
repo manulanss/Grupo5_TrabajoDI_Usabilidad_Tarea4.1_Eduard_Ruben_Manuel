@@ -1,0 +1,6 @@
+# cosas que genera NetBeans y no hace falta subir
+mejorado/build/
+mejorado/dist/
+mejorado/nbproject/private/
+*.class
+.DS_Store
